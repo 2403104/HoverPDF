@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="open_button" type="id" />
+    <item name="theme_button" type="id" />
+    <item name="page_info" type="id" />
+    <item name="mode_hindi" type="id" />
+    <item name="mode_english" type="id" />
+    <item name="pdf_view" type="id" />
+    <item name="card_title" type="id" />
+    <item name="card_body" type="id" />
+    <item name="card_status" type="id" />
+    <item name="card_line" type="id" />
+    <item name="card_sentence" type="id" />
+    <item name="card_copy" type="id" />
+</resources>

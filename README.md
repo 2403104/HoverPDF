@@ -52,4 +52,3 @@ version if they are signed with the same key.
 - Hindi meanings: Wiktionary (CC BY-SA), extracted by kaikki.org; github.com/bdrillard/english-hindi-dictionary ("free-use")
 - PDF engine: Pdfium through PdfiumAndroid (Apache 2.0 / BSD)
 - Translation and text recognition: Google ML Kit (ML Kit terms)
-# HoverPDF

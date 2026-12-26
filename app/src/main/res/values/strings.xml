@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoverPDF</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="hindi" translatable="false">हिंदी</string>
+    <string name="english" translatable="false">English</string>
+    <string name="dark_mode">Switch to dark mode</string>
+    <string name="light_mode">Switch to light mode</string>
+    <string name="line">Line</string>
+    <string name="sentence">Sentence</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="recent">Recent</string>
+    <string name="page_of">Page %1$d of %2$d</string>
+    <string name="pdf_page">PDF page</string>
+    <string name="go_to_page">Go to page</string>
+    <string name="password_needed">This PDF needs a password</string>
+    <string name="password_wrong">Wrong password, try again</string>
+    <string name="cannot_open">This file could not be opened. It may be damaged or not a PDF.</string>
+    <string name="cannot_find">This file is no longer available. Open it again with Open PDF.</string>
+    <string name="no_picker">No file picker found on this phone.</string>
+    <string name="no_meaning">No meaning found</string>
+    <string name="no_pack_yet">Not in the offline dictionary. It will be translated as soon as the Hindi pack is ready.</string>
+    <string name="pack_loading">Word by word for now: downloading Hindi pack (once)</string>
+    <string name="pack_offline">Word by word: connect to the internet once for full sentences</string>
+    <string name="how_to">Tap a word to see its meaning.\nDouble tap for the whole line.\nLong press and drag to select anything else.\nChoose हिंदी or English at the top.</string>
+</resources>

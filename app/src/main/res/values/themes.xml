@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HoverPdf" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#2563EB</item>
+        <item name="android:windowBackground">@color/launch_background</item>
+        <item name="android:forceDarkAllowed" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="29">false</item>
+    </style>
+    <color name="launch_background">#F4F5F7</color>
+</resources>
